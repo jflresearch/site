@@ -101,8 +101,11 @@ input,select,textarea{font-size:16px}
 .clock{justify-content:center;text-align:center}
 @media(max-width:640px){.clock>div:last-child:nth-child(odd){grid-column:1/-1}}
 .btn{text-shadow:none}
-main>section#home{position:sticky;padding-top:132px}
-@media(max-width:640px){main>section#home{padding-top:108px}}
+main>section#home{position:sticky;padding-top:84px}
+@media(max-width:640px){main>section#home{min-height:calc(100vh - 64px);min-height:calc(100svh - 64px - env(safe-area-inset-bottom,0px));padding:70px 14px 12px}
+#home h1{font-size:clamp(1.55rem,min(8.5vw,5vh),2.3rem)}
+#home .hero p{font-size:clamp(.9rem,2.2vh,1.05rem);line-height:1.45;margin:10px auto 14px}
+#home .hero .btn{display:inline-block;margin:0 3px 6px;padding:10px 14px}}
 </style><script>let t;try{t=localStorage.getItem('jfl-theme')}catch(e){}document.documentElement.dataset.theme=t||document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')</script></head><body><nav aria-label="Main"></nav><svg id="paths" viewBox="0 0 696 316" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><header><strong>JFL ESTATE RESEARCH</strong><button id="tt" type="button"><span class="moon">☾</span><span class="sun">☀︎</span></button></header><main>
 <section id="home">
 <div class="hero"><h1>Trace the money. Rebuild the title. Walk in with the exhibits.</h1>
